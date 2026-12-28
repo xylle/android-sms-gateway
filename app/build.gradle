@@ -149,4 +149,7 @@ dependencies {
     testImplementation("io.mockk:mockk:1.12.8")
     androidTestImplementation("androidx.test.ext:junit:1.1.3")
     androidTestImplementation("androidx.test.espresso:espresso-core:3.4.0")
+    // TLS proof of concept (LocalServerTlsTest): two ways to build a self-signed certificate
+    androidTestImplementation("io.ktor:ktor-network-tls-certificates:$ktor_version")
+    androidTestImplementation("org.bouncycastle:bcpkix-jdk15to18:1.87")
 }
